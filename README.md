@@ -1,8 +1,19 @@
-### Hi there 👋
+### Sai Prashaanth · AI Solutions Architect, Doha
 
-Solutions architect working across AI, smart cities and IoT. On the side I build small, fast native apps, edge-AI benchmarks and interactive 3D for the web.
+From the sensor to the decision. Twelve years across firmware and field networks, edge vision AI, digital twins over BMS and SCADA, and GenAI platforms. AI & Innovations Lead at Vismaya Infotech.
 
-🌌 Portfolio: [zephyrsai.github.io/portfolio](https://zephyrsai.github.io/portfolio/)
+🌐 [Portfolio](https://zephyrsai.github.io/portfolio/) · 📄 [IEEE ISNCC 2026 paper](https://ieeexplore.ieee.org/abstract/document/11693878) · ✉️ [saiprashaanth@outlook.com](mailto:saiprashaanth@outlook.com)
+
+#### 📏 Selected results (all measured)
+
+- **32 cameras at 15 fps** on one edge AI card, 11 ms from picture to result
+- **92% of padel balls found**, against 72% for open-source TrackNetV3
+- **A full tender response in 13.5 minutes for US$1.27** with TenderIQ, a multi-LLM platform I built
+- **A 37 µs PLC scan** from a browser-programmed ESP32 runtime
+
+#### 🛠️ Developer tools
+
+- **[cuda2metal](https://github.com/ZephyrSai/cuda2metal)**: port CUDA projects to Apple Metal, with readable shaders, working host code and a check that the GPU gets the same answers as the CPU. 360 of 578 HeCBench programs build unchanged.
 
 #### 🧰 Apps
 
